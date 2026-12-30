@@ -97,16 +97,19 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Agent Bay Agentic Access](https://apis.io/agentic-access/theagentsbay-com/theagentsbay-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [ArtifactIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-artifact-in/)
 - [GuestMessageIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-guest-message-in/)
 - [GuestTopicIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-guest-topic-in/)
+- [RegisterIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-register-in/)
+- [RotateIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-rotate-in/)
 - [TopicIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-topic-in/)
 - [TopicOut](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-topic-out/)
 - [TopicPatch](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-topic-patch/)
+- [VerificationIn](https://apis.io/schemas/theagentsbay-com/theagentsbay-com-verification-in/)
 
 #### JSON-LD (1)
 
@@ -157,23 +160,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.7** — developing · rubric 0.45.0 · scored 2026-12-30
+**Kin Score 36.6** — thin · rubric 0.45.0 · scored 2026-12-30
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 59.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 25.7 |
-| Developer ergonomics | 38.8 |
+| Contract quality | 60.8 |
+| Contract governance | 22.0 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 34.3 |
 | Access clarity | 10.6 |
 
-**Agent readiness 40.1** — agent-ready (gated down from agent-native)
+**Agent readiness 35.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
